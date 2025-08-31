@@ -1,0 +1,14 @@
+{% extends "curves/base.html" %}
+{% block title %}
+    Curves
+{% endblock title %}
+{% block content %}
+    <h1>Curves</h1>
+    {% for curve in curves %}
+        <h2>
+            <a href="{% url 'curves:curve_detail' curve.id %}">{{ curve.title }}</a>
+        </h2>
+        <p class="date">Published {{ curve.publish }} by {{ curve.author }}</p>
+        {{ curve.title }}
+    {% endfor %}
+{% endblock content %}

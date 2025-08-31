@@ -1,0 +1,10 @@
+{
+    "settings": {
+        "python.terminal.activateEnvInCurrentTerminal": true,
+        "python.defaultInterpreterPath": "../env/bin/python"
+    }
+    "djLint.indent": 2
+    "[html][djhtml][handlebars][hbs][mustache][jinja][jinja-html][nj][njk][nunjucks][twig]": {
+        "editor.defaultFormatter": "monosans.djlint"
+    }
+}
