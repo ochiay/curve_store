@@ -1,0 +1,25 @@
+#+TITLE: Pet project for portfolio
+#+AUTHOR: Vladimir Stetsyuk
+#+STARTUP: overview indent
+* About
+
+This is my pet project to store, sell and exchange vector graphics tips and tricks
+
+* What I want to make here
+
+** storage svg-files of typography patterns, tattoes
+
+probably for alphabets :3 like in deathh metall albums
+
+** payment system
+
+who knows, probably 'll figure out how to pay with cryptomoney
+
+** tag system for searching
+
+** cool webhh design, but not sure
+
+
+
+
+Good luck to me

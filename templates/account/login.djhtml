@@ -1,0 +1,12 @@
+{% extends "base.djhtml" %}
+{% load django_bootstrap5 %}
+{% block title %}Sign In{% endblock %}
+{% block content %}
+  <h1>Sign In</h1>
+  <p>Please, use the following form to log-in:</p>
+  <form action="{% url 'login' %}" method="post">
+    {% bootstrap_form form %}
+    {% csrf_token %}
+    <p><input type="submit" value="Log in"></p>
+  </form>
+{% endblock %}

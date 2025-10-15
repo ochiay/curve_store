@@ -1,0 +1,7 @@
+{% extends 'base.djhtml' %}
+
+{% block title %}Dashboard{% endblock title%}
+
+{% block content %}
+  Ремонт
+{% endblock content %}
